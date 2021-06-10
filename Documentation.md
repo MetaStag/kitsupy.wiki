@@ -9,7 +9,7 @@ If you pass in 'anime', it will return trending anime, and if you pass in 'manga
 
 Here's an example of the response it gives:
 ```python
->>> pykitsu.trending('anime')
+>>> kitsupy.trending('anime')
 {'41370': 'Kimetsu no Yaiba', '12': 'One Piece', '7442': 'Attack on Titan', '6448': 'Hunter x Hunter (2011)', '11469': 'Boku no Hero Academia', '13881': 'Boku no Hero Academia 3', '12268': 'Boku no Hero Academia 2', '1555': 'Naruto: Shippuuden', '1376': 'Death Note', '13569': 'Attack on Titan Season 3'}
 ```
 ---
@@ -27,7 +27,7 @@ The first key-value pair in the dictionary will be the number of results you get
 
 Here's an example response it gives, when the search returns results:
 ```python
->>> pykitsu.search('anime', 'Tokyo Ghoul')
+>>> kitsupy.search('anime', 'Tokyo Ghoul')
 {'count': 688, '9135': 'Tokyo Ghoul √A', '8271': 'Tokyo Ghoul', '10789': 'Tokyo Ghoul: "Jack"', '11294': 'Tokyo Ghoul: "Pinto"', '13929': 'Tokyo Ghoul:re', '41359': 'Tokyo Ghoul:re 2', '681': 'Tokyo Godfathers', '7359': 'Tokyo Ravens', '7706': 'Tokyo ESP', '2447': 'Tsubasa: Tokyo Revelations'}
 ```
 Note that even though `count` says 688 results were returned, the dictionary will only have the top 10 results.
@@ -64,7 +64,7 @@ The `id` has to be an integer, in the case it's not, or the id is invalid (doesn
 Here's an example of the response it gives:
 ```py
 >>> # MINOR SPOILERS for bakemonogatari in synopsis/description
->>> pykitsu.get_info('anime', 3919)
+>>> kitsupy.get_info('anime', 3919)
 {'createdAt': '2013-02-20T17:00:18.998Z', 'updatedAt': '2021-06-10T09:12:50.765Z', 'slug': 'bakemonogatari', 'synopsis': "Koyomi Araragi, a third-year high school student, manages to survive a vampire attack with the help of Meme Oshino, a strange man residing in an abandoned building. Though being saved from vampirism and now a human again, several side effects such as superhuman healing abilities and enhanced vision still remain. Regardless, Araragi tries to live the life of a normal student, with the help of his friend and the class president, Tsubasa Hanekawa.\nWhen fellow classmate Hitagi Senjougahara falls down the stairs and is caught by Araragi, the boy realizes that the girl is unnaturally weightless. Despite Senjougahara's protests, Araragi insists he help her, deciding to enlist the aid of Oshino, the very man who had once helped him with his own predicament.\nThrough several tales involving demons and gods, Bakemonogatari follows Araragi as he attempts to help those who suffer from supernatural maladies.\n\n[Written by MAL Rewrite] ", 'description': "Koyomi Araragi, a third-year high school student, manages to survive a vampire attack with the help of Meme Oshino, a strange man residing in an abandoned building. Though being saved from vampirism and now a human again, several side effects such as superhuman healing abilities and enhanced vision still remain. Regardless, Araragi tries to live the life of a normal student, with the help of his friend and the class president, Tsubasa Hanekawa.\nWhen fellow classmate Hitagi Senjougahara falls down the stairs and is caught by Araragi, the boy realizes that the girl is unnaturally weightless. Despite Senjougahara's protests, Araragi insists he help her, deciding to enlist the aid of Oshino, the very man who had once helped him with his own predicament.\nThrough several tales involving demons and gods, Bakemonogatari follows Araragi as he attempts to help those who suffer from supernatural maladies.\n\n[Written by MAL Rewrite] ", 'coverImageTopOffset': 20, 'titles': {'en': 'Bakemonogatari', 'en_jp': 'Bakemonogatari', 'ja_jp': '化物語'}, 'canonicalTitle': 'Bakemonogatari', 'abbreviatedTitles': ['Ghostory'], 'averageRating': '82.17', 'ratingFrequencies': {'2': '1175', '3': '20', '4': '185', '5': '15', '6': '210', '7': '25', '8': '1762', '9': '30', '10': '810', '11': '56', '12': '2047', '13': '155', '14': '7088', '15': '322', '16': '10366', '17': '638', '18': '10455', '19': '397', '20': '16288'}, 'userCount': 90765, 'favoritesCount': 3224, 'startDate': '2009-07-03', 'endDate': '2010-06-25', 'nextRelease': None, 'popularityRank': 60, 'ratingRank': 123, 'ageRating': 'R', 'ageRatingGuide': '17+ (violence & profanity)', 'subtype': 'TV', 'status': 'finished', 'tba': '', 'posterImage': {'tiny': 'https://media.kitsu.io/anime/poster_images/3919/tiny.jpg?1597699082', 'small': 'https://media.kitsu.io/anime/poster_images/3919/small.jpg?1597699082', 'medium': 'https://media.kitsu.io/anime/poster_images/3919/medium.jpg?1597699082', 'large': 'https://media.kitsu.io/anime/poster_images/3919/large.jpg?1597699082', 'original': 'https://media.kitsu.io/anime/poster_images/3919/original.jpg?1597699082', 'meta': {'dimensions': {'tiny': {'width': 110, 'height': 156}, 'small': {'width': 284, 'height': 402}, 'medium': {'width': 390, 'height': 554}, 'large': {'width': 550, 'height': 780}}}}, 'coverImage': {'tiny': 'https://media.kitsu.io/anime/cover_images/3919/tiny.jpg?1597701683', 'small': 'https://media.kitsu.io/anime/cover_images/3919/small.jpg?1597701683', 'large': 'https://media.kitsu.io/anime/cover_images/3919/large.jpg?1597701683', 'original': 'https://media.kitsu.io/anime/cover_images/3919/original.jpg?1597701683', 'meta': {'dimensions': {'tiny': {'width': 840, 'height': 200}, 'small': {'width': 1680, 'height': 400}, 'large': {'width': 3360, 'height': 800}}}}, 'episodeCount': 15, 'episodeLength': 24, 'totalLength': 360, 'youtubeVideoId': 'PugZi9QKL64', 'showType': 'TV', 'nsfw': False}
 ```
 ---
@@ -82,6 +82,6 @@ If the `id` is not an integer, or it's invalid (doesn't point to a title of the 
 
 Here's an example of the response it gives:
 ```py
->>> pykitsu.get_family('anime', 3919)
+>>> kitsupy.get_family('anime', 3919)
 {'27161': 'Mayoi Hachikuji', '27162': 'Tsubasa Hanekawa', '27163': 'Suruga Kanbaru', '27166': 'Nadeko Sengoku', '27158': 'Hitagi Senjougahara', '27160': 'Tsukihi Araragi', '27159': 'Karen Araragi', '27164': 'Meme Oshino', '27165': 'Shinobu Oshino', '27167': 'Father Senjougahara'}
 ```
