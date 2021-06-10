@@ -7,3 +7,5 @@ The wrapper is not very big, just around 80loc. There are 4 functions, `trending
 ##### Prerequisites
 A basic knowledge of python is required of course, all the responses are either dictionaries or errors (either of ValueError or KeyError)
 
+The next page has the actual [docs](https://github.com/MetaStag/Pykitsu/wiki/Documentation)
+
